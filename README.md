@@ -1,4 +1,4 @@
-# TitikKritis
+# Titik Kritis
 
 **TitikKritis** is a web-based platform for people to submit complaints, criticism, and reports about problems around them.
 
